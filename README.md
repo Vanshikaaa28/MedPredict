@@ -107,9 +107,8 @@ Then open the local address shown in the terminal (usually http://localhost:8501
 ## Team
 
 Built as an institute group project.
-- **Vanshika Jaiswal** – Pregnancy risk model
-- **Vaibhav Arora**
-- *(add other team members)*
+- **Vanshika Jaiswal** – Pregnancy risk model, Dashboard
+- **Anushka Kesarwani** - Fetal health model
 
 ---
 
