@@ -92,8 +92,8 @@ Then open the local address shown in the terminal (usually http://localhost:8501
 
 ## Datasets
 
-- **Maternal Health Risk** dataset (Kaggle): 1,014 records with age, blood pressure, blood sugar, body temperature, heart rate and risk level.
-- **Fetal Health Classification** dataset (Kaggle): 2,126 CTG records labelled Normal, Suspect or Pathological.
+- **[Maternal Health Risk](https://www.kaggle.com/datasets/csafrit2/maternal-health-risk-data)** dataset (Kaggle): 1,014 records with age, blood pressure, blood sugar, body temperature, heart rate and risk level.
+- **[Fetal Health Classification](https://www.kaggle.com/datasets/andrewmvd/fetal-health-classification)** dataset (Kaggle): 2,126 CTG records labelled Normal, Suspect or Pathological.
 
 ---
 
